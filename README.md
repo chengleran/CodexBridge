@@ -49,5 +49,3 @@ py -3.12 -m venv .venv
 ```
 
 生成的程序位于 `dist\CodexBridge.exe`。第三方组件声明见 [NOTICES.txt](NOTICES.txt)。
-
-本版在一台 Windows x64 电脑上使用 Codex 0.177.4 测试过。通过 Codex 后台接口，在同一临时对话中依次调用 GPT、DeepSeek Flash、DeepSeek V4 Pro 和 GPT，核对了上下文延续。另在隔离配置中测试了路由修复与恢复直连。其他设备和版本尚未验证。
